@@ -33,7 +33,7 @@ Then,
 
 ```bash
 cd /home/vagrant/photomanager
-pipenv install
+pipenv install --dev --deploy
 ```
 
 to install all dependencies. Finally, to start the development servers, run
