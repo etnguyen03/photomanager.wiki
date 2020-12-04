@@ -112,7 +112,7 @@ To be written. (However, it's pretty similar to the non-Swarm deployment.)
   AUTHENTICATION_BACKENDS += ['django.contrib.auth.backends.ModelBackend']
   ```
 
-  and then using `pipenv run ./manage.py createsuperuser` to create a user.
+  and then using `pipenv run ./manage.py createsuperuser` to create a user, and authenticating using the Django administration login (`localhost:8000/admin`).
 
 Clone this repository.
 
