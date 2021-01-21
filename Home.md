@@ -148,12 +148,13 @@ vagrant ssh
 Then, within this shell, to start the development servers, run
 
 ```bash
+/home/vagrant/photomanager/scripts/install_dependencies.sh
 /home/vagrant/photomanager/scripts/start_servers.sh
 ```
 
-This script installs dependencies twice: one time as the `vagrant` user, and a second time as the `root` user.
+The first script installs dependencies twice: one time as the `vagrant` user, and a second time as the `root` user.
 
-Then, it starts a `tmux` session with `celery -A photomanager worker -l INFO` and `./manage.py runserver 0.0.0.0:8000`.
+The second script starts a `tmux` session with `celery -A photomanager worker -l DEBUG`, `pipenv run celery -A photomanager beat -l DEBUG`, and `./manage.py runserver 0.0.0.0:8000`.
 
 Point your browser to `localhost:8000` to access `photomanager`.
 
